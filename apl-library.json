@@ -1,0 +1,20 @@
+{
+  "name": "assemblyline_core",
+  "package": "assemblyline-core",
+  "version": "1.0.0",
+  "title": "مكتبة assemblyline_core للغة APL",
+  "description": "مكتبة assemblyline_core للغة APL. كلمات عربية للغة APL تلف حزمة assemblyline_core.",
+  "entry": "assemblyline_core_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "assemblyline-core"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "assemblyline_core"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-assemblyline_core"
+}
