@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة assemblyline_core للغة APL
 
 مكتبة assemblyline_core للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `assemblyline_core`.
